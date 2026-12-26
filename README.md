@@ -1,5 +1,5 @@
 # Feasibility-study-of-Hesselo-Offshore-Wind-Farm
-# Hesselø Offshore Wind Farm — Feasibility Analysis & Bidding Strategy
+
 
 A techno-economic, financial, and socio-economic feasibility study for the **Hesselø Offshore Wind Farm** (Kattegat, Denmark), evaluating bidding strategies across three auction designs under the **DTU Course 46205: Feasibility Studies of Energy Projects** (2026).
 
@@ -89,7 +89,6 @@ Discounted at **3.5%** (Danish Ministry of Finance guidelines), with a social co
 - **Avatangelos Georgios**
 - **Kastas Evangelos**
 - **Panagopoulos Filippos**
-- **Kaparis Theofilos Alexios**
 
 ---
 
